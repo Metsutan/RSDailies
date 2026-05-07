@@ -1,0 +1,191 @@
+body {
+    background: #000;
+    color: #c3c3c3;
+    padding-top: 72px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+}
+
+.table> :not(:first-child) {
+    border-top: 0;
+}
+
+.table> :not(caption)>*>* {
+    padding: 0.48rem 0.68rem;
+}
+
+.form-control.is-invalid {
+    padding: .375rem .75rem;
+}
+
+footer {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 18px;
+}
+
+footer a,
+footer a:active,
+footer a:link,
+footer a:visited {
+    margin: 0 5px;
+    color: #777;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer a img {
+    height: 16px;
+    width: 16px;
+    margin-right: 3px;
+}
+
+.countdown {
+    font-size: 0.92rem;
+    white-space: nowrap;
+}
+
+.dragover {
+    opacity: 0.4;
+    border: 3px dotted #666;
+}
+
+.hidden {
+    display: none !important;
+}
+
+div.table_container:not([data-show-hidden="true"]) .activity_table tr[data-completed="hide"] {
+    display: none;
+    visibility: hidden;
+}
+
+div.table_container[data-show-hidden="true"] .activity_table tr[data-completed="hide"] .activity_notes,
+div.table_container[data-show-hidden="true"] .activity_table tr[data-completed="hide"] .activity_status {
+    background-color: #4a3a08;
+    box-shadow: inset 0 0 0 9999px #4a3a08;
+    cursor: not-allowed;
+}
+
+div.table_container[data-show-hidden="true"] .activity_table tr:hover[data-completed="hide"] .activity_notes,
+div.table_container[data-show-hidden="true"] .activity_table tr:hover[data-completed="hide"] .activity_status {
+    background-color: #382c06;
+    box-shadow: inset 0 0 0 9999px #382c06;
+}
+
+div.table_container[data-show-hidden="true"] .activity_table tr[data-completed="hide"] .activity_check_off {
+    display: inline-flex;
+    visibility: visible;
+    opacity: 0.55;
+}
+
+div.table_container[data-show-hidden="true"] .activity_table tr[data-completed="hide"] .activity_check_on {
+    display: none;
+    visibility: hidden;
+}
+
+div.table_container[data-show-hidden="true"] .activity_table tr[data-completed="hide"] .activity_desc,
+div.table_container[data-show-hidden="true"] .activity_table tr[data-completed="hide"] .activity_name a {
+    opacity: 0.8;
+}
+
+/* keep completed rows visually red for the current tracker state model */
+.activity_table tr[data-completed="true"] .activity_notes,
+.activity_table tr[data-completed="true"] .activity_status {
+    background-color: var(--ds-row-complete, #163600);
+    box-shadow: inset 0 0 0 9999px var(--ds-row-complete, #163600);
+}
+
+.activity_table tr[data-completed="true"] td.activity_name::before {
+    background: transparent;
+}
+
+.activity_table tr[data-completed="true"] .activity_status .activity_check_off {
+    display: inline-flex;
+    visibility: visible;
+}
+
+.activity_table tr[data-completed="true"] .activity_status .activity_check_on {
+    display: none;
+    visibility: hidden;
+}
+
+.activity_table tr:hover[data-completed="true"] .activity_notes,
+.activity_table tr:hover[data-completed="true"] .activity_status {
+    background-color: var(--ds-row-complete-hover, #102700);
+    box-shadow: inset 0 0 0 9999px var(--ds-row-complete-hover, #102700);
+}
+
+.activity_table tr:hover[data-completed="true"] td.activity_name::before {
+    background: transparent;
+}
+
+.activity_table tr[data-completed="false"] .activity_notes,
+.activity_table tr[data-completed="false"] .activity_status,
+.activity_table tr[data-completed="idle"] .activity_notes,
+.activity_table tr[data-completed="idle"] .activity_status,
+.activity_table tr[data-completed="running"] .activity_notes,
+.activity_table tr[data-completed="running"] .activity_status {
+    background-color: #590505;
+    box-shadow: inset 0 0 0 9999px #590505;
+}
+
+.activity_table tr:hover[data-completed="false"] .activity_notes,
+.activity_table tr:hover[data-completed="false"] .activity_status,
+.activity_table tr:hover[data-completed="idle"] .activity_notes,
+.activity_table tr:hover[data-completed="idle"] .activity_status,
+.activity_table tr:hover[data-completed="running"] .activity_notes,
+.activity_table tr:hover[data-completed="running"] .activity_status {
+    background-color: #3b0404;
+    box-shadow: inset 0 0 0 9999px #3b0404;
+}
+
+.modal-content {
+    background-color: #343a40;
+    color: #fff;
+}
+
+.form-control[readonly] {
+    color: #555;
+}
+
+:root {
+    --ds-bg: #000;
+    --ds-text: #c3c3c3;
+    --ds-muted: #b9b9b9;
+    --ds-muted-2: #cfcfcf;
+    --ds-footer: #777;
+    --ds-link-hover: #4083ca;
+    --ds-nav-bg: #1f2f38;
+    --ds-menu-bg: #343a40;
+    --ds-panel-bg: #111;
+    --ds-panel-border: #2a2a2a;
+    --ds-panel-header-start: #151515;
+    --ds-panel-header-end: #1d232b;
+    --ds-panel-header-border: #2d2d2d;
+    --ds-row-name-bg: #111;
+    --ds-row-child-bg: #0a0a0a;
+    --ds-row-group-start: #141414;
+    --ds-row-group-end: #1b222a;
+    --ds-row-subgroup-start: #171717;
+    --ds-row-subgroup-end: #202020;
+    --ds-row-complete: #163600;
+    --ds-row-complete-hover: #102700;
+    --ds-row-incomplete: #590505;
+    --ds-row-incomplete-hover: #3b0404;
+    --ds-row-hidden: #4a3a08;
+    --ds-row-hidden-hover: #382c06;
+    --ds-row-name-overlay: rgba(40, 130, 73, 0.18);
+    --ds-row-name-overlay-hover: rgba(40, 130, 73, 0.25);
+    --ds-row-status-border: rgba(0, 0, 0, 0.18);
+    --ds-duration-note: #aad4ff;
+    --ds-location-note: #b8d8b0;
+    --ds-profit: #c1991c;
+    --ds-checkbox-width: 56px;
+    --ds-checkbox-width-sm: 48px;
+    --ds-section-gap: 6px;
+    --ds-row-height: 30px;
+    --ds-rounding-radius: 14px;
+    --ds-checkbox-border: rgba(255, 255, 255, 0.15);
+}
